@@ -32,3 +32,14 @@ Once installed, start it like any app (Spotlight: "nimotch"). Turn "Open at logi
 Tokens are stored in the macOS Keychain, never in this repository.
 
 For architecture and contribution notes see [CLAUDE.md](CLAUDE.md). For the plan and history see [docs/PLAN.md](docs/PLAN.md).
+
+## Contributing
+Pull requests are welcome. Fork the repo, make your change on a branch, run `./scripts/test.sh`, and open a PR
+against `main`. By contributing you agree that your contribution is licensed under GPL-3.0, like the rest of the project.
+
+## License
+Copyright (C) 2026 Nimai Leuenberger
+
+nimotch is free software: you can redistribute it and/or modify it under the terms of the
+[GNU General Public License v3.0](LICENSE). Changed versions you share must also be released under GPL-3.0
+with their source code.
